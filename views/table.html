@@ -28,7 +28,6 @@
       }
       var labels = box.querySelectorAll('strong');
 
-      /* Le second libellé (Location) et tout ce qui le suit disparaissent */
       if (labels.length > 1) {
         var node = labels[1];
         var block = node.parentNode;
@@ -55,7 +54,6 @@
         }
       }
 
-      /* Le premier libellé (Source) disparaît, le reste de la ligne demeure */
       if (labels.length) {
         var first = labels[0];
         var next = first.nextSibling;

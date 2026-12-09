@@ -3,61 +3,61 @@
 
   # Exploirateurs de bruines
 
-  Système de jeu pour [Encounter+](https://itunes.apple.com/us/app/encounter+/id1170693487?ls=1&mt=8)
+  Game system for [Encounter+](https://itunes.apple.com/us/app/encounter+/id1170693487?ls=1&mt=8)
 
   ![Version](https://img.shields.io/badge/version-1.1.0-blue)
   ![Encounter+](https://img.shields.io/badge/Encounter%2B-%E2%89%A5%205.1.0-green)
-  ![Langues](https://img.shields.io/badge/langues-FR%20%7C%20EN-lightgrey)
+  ![Languages](https://img.shields.io/badge/languages-FR%20%7C%20EN-lightgrey)
 
-[🇬🇧 English version](README-en.md)
+  [🇫🇷 Version française](README.fr.md)
 </div>
 
 > [!NOTE]
-> Ce système ne contient pas de contenu du jeu (règles, ressources, images…). Il fournit la structure nécessaire au système : les fiches, les vues, le thème et les réglages. Le contenu doit être saisi manuellement dans la bibliothèque d'Encounter+. 
+> This system does not contain any game content (rules, resources, images…). It provides the structure the system needs: sheets, views, theme and settings. Content must be entered manually in the Encounter+ library. The English labels used by the system (Exploiteer, True Tales, Gross-outs…) are unofficial translations.
 
-## Qu'est-ce que *Exploirateurs de bruines* ?
+## What is *Exploirateurs de bruines*?
 
-*Exploirateurs de bruines* est un jeu de rôle de fantasy post-apocalyptique créé par [Vivien Féasson](https://vivienfeasson.com) et publié par les éditions de L'Averse. Vous incarnez des enfants perdus dans la Ville, un labyrinthe sous une pluie qui ne s'arrête jamais, où rôdent les sirènes, des monstres qui prennent toutes les formes pour croquer les gaminots. Pour survivre, les enfants ont bâti des enclaves, et les Exploirateurs sont ceux qui osent en sortir pour aller fouiller les bruines, ces quartiers que personne n'a réussi à dompter, en quête de boustifaille et de trésors.
+*Exploirateurs de bruines* is a post-apocalyptic fantasy role-playing game created by [Vivien Féasson](https://vivienfeasson.com) and published by Éditions de L'Averse. You play lost children in the City, a maze under a rain that never stops, where sirens prowl: monsters that take any shape to eat the kids. To survive, the children have built enclaves, and the Exploiteers are those who dare to leave them and search the *bruines* (the "drizzles"), the districts nobody has managed to tame, in search of grub and treasure.
 
-Le jeu a un ton enfantin, drôle et inquiétant à la fois. Les règles sont légères : six Résistances notées de 1 à 20 (on réussit un test en faisant au plus son score au D20), des classes, de l'usure sur l'équipement, et un Maître ou une Maîtresse Déluge (MD) qui bricole quand les règles ne suffisent plus. Il emprunte des idées à *The Black Hack* et à *Macchiato Monsters*, et il invite à recycler de vieux « donjons » pour inventer de nouvelles bruines. On le rapproche donc volontiers du mouvement OSR (*Old School Renaissance*).
+The tone is childlike, funny and unsettling at once. The rules are light: six Resistances rated from 1 to 20 (a test succeeds if you roll no higher than your score on a D20), classes, wear on equipment, and a Deluge Master (MD), the game's GM, who improvises when the rules run out. It borrows ideas from *The Black Hack* and *Macchiato Monsters*, and it encourages recycling old "dungeons" to invent new bruines. It is therefore often compared to the Old School Renaissance (OSR) movement.
 
 ## Installation
 
-1. Téléchargez `edb.system` dans sa [dernière version](https://github.com/BriocheMasquee/edb/releases/latest).
-2. Ouvrez le fichier avec Encounter+ (Réglages, puis Import). Le système s'installe et devient le système principal.
+1. Download `edb.system` from the [latest release](https://github.com/BriocheMasquee/edb/releases/latest).
+2. Open the file with Encounter+ (Settings, then Import). The system installs and becomes the primary system.
 
-## Réglages du système
+## System settings
 
-**Initiative.** Le jeu n'a pas de système d'initiative : les Exploirateurs agissent, puis MD réagit. Un système d'initiative est néanmoins implémenté dans l'application. Choisissez la formule dans les réglages du système (groupe « Initiative »), avant le début de la partie :
+**Initiative.** The game has no initiative system: the Exploiteers act, then the GM reacts. The app still needs initiative values, so one is built in. Choose the formula in the system settings ("Initiative" group) before the game starts:
 
-| Type d'initiative | Valeur |
+| Initiative type | Value |
 |---|---|
-| Selon la règle (par défaut) | Exploirateurs 1, bestioles 0. Le MD ajuste à la main. |
-| Test « Tu m'attraperas pas ! » | Exploirateurs : 7 si le test réussit, 0 sinon. Bestiole : sa vitesse. |
-| Valeur de vitesse | Bestiole : sa vitesse. Exploirateurs : celle d'un gaminot. |
+| By the Rules (default) | Exploiteers 1, critters 0. The GM adjusts by hand. |
+| Test “You can’t catch me!” | Exploiteers: 7 if the test succeeds, 0 otherwise. Critters: their speed. |
+| Speed Value | Critters: their speed. Exploiteers: a kiddo’s speed. |
 
-Les vitesses vont de la tortue (1) au guépard (6).
+Speeds range from the turtle (1) to the cheetah (6).
 
-**Cartes.** Le jeu compte les distances en cases. Dans les réglages de chaque carte, mettez l'échelle à `1` et l'unité à `sq` ou `cases`.
+**Maps.** The game counts distances in squares. In each map's settings, set the scale to `1` and the unit to `sq` or `squares`.
 
-**Images.** Les réglages du système (groupe « Interface ») permettent de choisir l'image affichée dans les listes et dans le suivi de combat : icône, image ou jeton.
+**Images.** The system settings ("Interface" group) let you choose which image is shown in lists and in the combat tracker: icon, image or token.
 
-## Utilisation de la fiche personnage
+## Using the character sheet
 
-**Niveau** : laissé vide, il compte pour le niveau 1. Les compétences spécifiques à d'autres niveaux apparaissent automatiquement à partir du niveau 2.
+**Level**: if left empty, it counts as level 1. Skills for higher levels appear automatically from level 2.
 
-**Résistances** : le bouton **Test** lance un D20, réussi si le dé est inférieur ou égal au score. Un sélecteur permet de choisir le type de lancer (normal, avec avantage ou désavantage). Une règle alternative d'avantage/désavantage est sélectionnable en éditant la fiche (onglet Caracs). Le journal affiche **1** pour une réussite et **0** pour un échec.
+**Resistances**: the **Test** button rolls a D20, successful if the die is lower than or equal to the score. A selector chooses the type of roll (normal, with advantage or with disadvantage). An alternative advantage/disadvantage rule can be selected when editing the sheet (Stats tab). The log shows **1** for a success and **0** for a failure.
 
-**Points de vie** : saisissez les points de vie actuels, maximum et le dé de vie. Toucher le cadre des PV ouvre la gestion des PV d'Encounter+.
+**Hit points**: enter the current hit points, the maximum hit points and the hit die. Tapping the HP box opens Encounter+'s health management.
 
-**Célébrité** : la fiche indique combien il manque de points de célébrité avant de monter de niveau. La remise à zéro au passage de niveau se fait manuellement.
+**Fame**: the sheet shows how many fame points are missing before gaining a level. Resetting fame at level-up is done manually.
 
-**Objets** : un bouton lance les dégâts d'une arme. Le menu d'usure tire le dé d'usure et permet de changer de dé (de D12 à D4). Les cases à cocher comptent les utilisations restantes des équipements et des provisions.
+**Items**: a button rolls a weapon's damage. The usage menu rolls the usage die and lets you change dice (from D12 down to D4). The checkboxes track the remaining uses of gear and provisions.
 
-**Encombrement** : la fiche calcule le total et signale encombré (4 à 6), surchargé (7 à 9) et écrasé (10 et plus).
+**Encumbrance**: the sheet computes the total and flags burdened (4 to 6), overloaded (7 to 9) and crushed (10 or more).
 
-## Crédits et licences
+## Credits and licenses
 
-*Exploirateurs de bruines* est un jeu des éditions de L'Averse©. Concept, textes et publication : Vivien Féasson. Conception artistique, illustrations et mise en page : Willy Cabourdin.
+*Exploirateurs de bruines* is a game published by Éditions de L'Averse©. Concept, text and publication: Vivien Féasson. Artistic design, illustrations and layout: Willy Cabourdin.
 
-Polices : [Merriweather](fonts/OFL-Merriweather.txt), [Oswald](fonts/OFL-Oswald.txt) et [Covered By Your Grace](fonts/OFL-Covered%20By%20Your%20Grace.txt), sous licence SIL Open Font License.
+Fonts: [Merriweather](fonts/OFL-Merriweather.txt), [Oswald](fonts/OFL-Oswald.txt) and [Covered By Your Grace](fonts/OFL-Covered%20By%20Your%20Grace.txt), under the SIL Open Font License.
